@@ -57,7 +57,7 @@ Python, NumPy, pandas, scikit-learn, XGBoost, Jupyter Notebook
 ## Getting Started
 
 ```bash
-git clone https://github.com/omayrgk-cyber/california-house-price-prediction.git
+git clone https://github.com/omayr-yehia/california-house-price-prediction.git
 cd california-house-price-prediction
 pip install -r requirements.txt
 jupyter notebook model.ipynb
@@ -82,4 +82,4 @@ The dataset downloads automatically the first time you run the notebook, so an i
 
 ## Author
 
-**Omayr Yehia Ahmad** · [GitHub](https://github.com/omayrgk-cyber)
+**Omayr Yehia Ahmad** · [GitHub](https://github.com/omayr-yehia)
